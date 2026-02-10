@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Registration Form | Spring Boot</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="User Registration Form using Spring Boot, MySQL and Email Notification">
+    <meta name="author" content="Abhimanyu Tiwari">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="container">
+        <div class="box">
+            <h2>Registration Form</h2>
+
+            <form action="/saveUser" method="post">
+
+                <input type="text" name="name" id="name" class="input" placeholder="Enter your name" minlength="3">
+
+                <p class="msg"></p>
+
+                <input type="email" name="email" id="email" class="input" placeholder="Enter your email">
+
+                <p class="msg"></p>
+
+                <input type="number" name="phone" id="phone" class="input" placeholder="Enter your mobile number">
+
+                <p class="msg"></p>
+
+                <input type="password" name="password" id="password" class="input" placeholder="Enter your password"
+                    minlength="6">
+
+                <p class="msg"></p>
+
+                <button type="submit" id="btn">Register</button>
+
+            </form>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 Abhimanyu Tiwari · Spring Boot Registration Project</p>
+    </footer>
+    <script src="from.js"></script>
+
+</body>
+
+</html>
